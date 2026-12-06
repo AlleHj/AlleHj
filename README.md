@@ -14,6 +14,7 @@ Här kan du se realtidsstatus för mina integrationer. Alla projekt testas autom
 
 | Projekt | CI/CD (Current) | Test Next (Dev) |
 | :--- | :---: | :---: |
+| **[elnat_effekttoppar](https://github.com/AlleHj/elnat_effekttoppar)** | [![CI](https://github.com/AlleHj/elnat_effekttoppar/actions/workflows/ci.yaml/badge.svg)](https://github.com/AlleHj/elnat_effekttoppar/actions) | [![Next](https://github.com/AlleHj/elnat_effekttoppar/actions/workflows/next.yaml/badge.svg)](https://github.com/AlleHj/elnat_effekttoppar/actions) |
 | **[elpris-kvart](https://github.com/AlleHj/elpris-kvart)** | [![CI](https://github.com/AlleHj/elpris-kvart/actions/workflows/ci.yaml/badge.svg)](https://github.com/AlleHj/elpris-kvart/actions) | [![Next](https://github.com/AlleHj/elpris-kvart/actions/workflows/next.yaml/badge.svg)](https://github.com/AlleHj/elpris-kvart/actions) |
 | **[knx_doubleclick](https://github.com/AlleHj/knx_doubleclick)** | [![CI](https://github.com/AlleHj/knx_doubleclick/actions/workflows/ci.yaml/badge.svg)](https://github.com/AlleHj/knx_doubleclick/actions) | [![Next](https://github.com/AlleHj/knx_doubleclick/actions/workflows/next.yaml/badge.svg)](https://github.com/AlleHj/knx_doubleclick/actions) |
 | **[linux_updates](https://github.com/AlleHj/linux_updates)** | [![CI](https://github.com/AlleHj/linux_updates/actions/workflows/ci.yaml/badge.svg)](https://github.com/AlleHj/linux_updates/actions) | [![Next](https://github.com/AlleHj/linux_updates/actions/workflows/next.yaml/badge.svg)](https://github.com/AlleHj/linux_updates/actions) |
